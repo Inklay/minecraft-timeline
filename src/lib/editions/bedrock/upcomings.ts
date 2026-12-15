@@ -2,6 +2,16 @@ import type { NaiveVersion } from '..'
 
 export const upcomings: NaiveVersion[] = [
   {
+    subtitle: "27.0",
+    type: "minor",
+    possibleDate: "Q1 2027",
+    learnMore: "@Bedrock_Edition_27.0",
+    mainFeatures: [
+      { text: "Small Changes and Bug Fixes" }
+    ]
+  },
+
+  {
     title: "First Drop 2027",
     subtitle: "27.10",
     possibleDate: "Q1 2027",

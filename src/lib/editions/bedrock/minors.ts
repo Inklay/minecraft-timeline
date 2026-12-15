@@ -2533,5 +2533,15 @@ export const minors: Version[] = [
     mainFeatures: [
       { text: "Released for Android and ChromeOS only, with no changelog" }
     ]
+  },
+
+  {
+    subtitle: "26.71",
+    type: "minor",
+    date: "2026-12-15",
+    learnMore: "@Bedrock_Edition_26.71",
+    mainFeatures: [
+      { text: "Updated the main menu with Ore UI, slowly rolling out to all players." }
+    ]
   }
 ] as const;
