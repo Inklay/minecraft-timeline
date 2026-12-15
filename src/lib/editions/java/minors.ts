@@ -1189,27 +1189,27 @@ export const minors: Version[] = [
     date: '2025-10-07',
     learnMore: '@Java_Edition_1.21.10',
     mainFeatures: [
-      { text: 'Small Changes and Bug Fixes' },
-    ],
+      { text: "Small Changes and Bug Fixes" }
+    ]
   },
 
   {
-    subtitle: '26.1.1',
-    type: 'minor',
-    date: '2026-04-01',
-    learnMore: '@Java_Edition_26.1.1',
+    subtitle: "26.1.1",
+    type: "minor",
+    date: "2026-04-01",
+    learnMore: "@Java_Edition_26.1.1",
     mainFeatures: [
-      { text: 'Small Changes and Bug Fixes' },
-    ],
+      { text: "Fixes an issue with chat reporting" }
+    ]
   },
 
   {
-    subtitle: '26.1.2',
-    type: 'minor',
-    date: '2026-04-09',
-    learnMore: '@Java_Edition_26.1.2',
+    subtitle: "26.1.2",
+    type: "minor",
+    date: "2026-04-09",
+    learnMore: "@Java_Edition_26.1.2",
     mainFeatures: [
-      { text: 'Small Changes and Bug Fixes' },
-    ],
-  },
-] as const
+      { text: "Small UI tweaks and an exploit fix" }
+    ]
+  }
+] as const;
