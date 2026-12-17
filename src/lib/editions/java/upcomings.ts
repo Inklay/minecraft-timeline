@@ -2,16 +2,6 @@ import type { NaiveVersion } from '..'
 
 export const upcomings: NaiveVersion[] = [
   {
-    subtitle: "26.4.1",
-    type: "minor",
-    possibleDate: "December 2026",
-    learnMore: "@Java_Edition_26.4.1",
-    mainFeatures: [
-      { text: "Small Changes and Bug Fixes" }
-    ]
-  },
-
-  {
     title: "First Drop 2027",
     subtitle: "27.1",
     possibleDate: "Q1 2027",

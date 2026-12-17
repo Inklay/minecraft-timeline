@@ -1211,5 +1211,19 @@ export const minors: Version[] = [
     mainFeatures: [
       { text: "Small UI tweaks and an exploit fix" }
     ]
-  }
+  },
+
+  {
+    subtitle: "26.4.1",
+    type: "minor",
+    date: "2026-12-17",
+    learnMore: "@Java_Edition_26.4.1",
+    mainFeatures: [
+      { text: "Fixed crashes on certain graphics devices" },
+      { text: "Worlds over 5GB in size can now be uploaded to Realms" },
+      { text: "Fixed an issue where resetting a realms world didn’t work correctly" },
+      { text: "The maximum FOV after applying effects is now limited to 135" }
+    ]
+  },
+
 ] as const;
